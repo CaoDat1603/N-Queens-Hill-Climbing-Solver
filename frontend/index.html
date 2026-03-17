@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>N-Queens Visualizer</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<h2>N-Queens Visualizer</h2>
+
+<button onclick="prevStep()">⬅ Prev</button>
+<button onclick="nextStep()">Next ➡</button>
+<button onclick="autoRun()">▶ Auto</button>
+<button onclick="replay()">🔁 Replay</button>
+
+<p id="info"></p>
+
+<div class="main-container">
+
+  <!-- BOARD -->
+  <div style="position:relative;">
+    <div id="board"></div>
+
+    <canvas id="lineCanvas"
+      width="500" height="500"
+      style="position:absolute; top:0; left:0; pointer-events:none;">
+    </canvas>
+  </div>
+
+  <!-- RESULT -->
+  <div id="resultPanel">
+    <b>Conflict visualization:</b>
+    <div id="resultList"></div>
+  </div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>

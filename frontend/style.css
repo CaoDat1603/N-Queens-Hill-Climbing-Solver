@@ -1,0 +1,81 @@
+body {
+  font-family: Arial;
+  margin: 0;
+  padding: 10px;
+}
+
+/* ===== LAYOUT ===== */
+.main-container {
+  display: flex;
+  gap: 30px;
+  width: 100%;
+  align-items: flex-start;
+}
+
+/* ===== BOARD ===== */
+#board {
+  min-width: 400px;
+}
+
+.row {
+  display: flex;
+}
+
+.cell {
+  width: 50px;
+  height: 50px;
+  border: 1px solid black;
+  text-align: center;
+  line-height: 50px;
+  cursor: pointer;
+}
+
+.queen {
+  background: pink;
+}
+
+.attack {
+  background: red;
+  color: white;
+  font-weight: bold;
+}
+
+/* ===== RESULT PANEL ===== */
+#resultPanel {
+  flex: 1;
+  min-width: 250px;
+  border: 1px solid black;
+  padding: 10px;
+  background: #f9f9f9;
+
+  max-height: 500px;
+  overflow-y: auto;
+}
+
+/* ===== CONFLICT LIST ===== */
+#resultList {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, auto));
+  gap: 10px;
+}
+
+/* 🔥 CARD KHÔNG BỊ ÉP */
+#resultList > div {
+  border: 1px solid #aaa;
+  border-radius: 6px;
+  padding: 6px;
+  background: #fff;
+  text-align: center;
+
+  width: max-content;   /* QUAN TRỌNG */
+}
+
+/* ===== MINI BOARD ===== */
+.mini-cell {
+  width: 20px;
+  height: 20px;
+  border: 1px solid #ccc;
+  display: inline-block;
+  text-align: center;
+  line-height: 20px;
+}
